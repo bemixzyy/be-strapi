@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "danh_muc_su_kiens",
+  "info": {
+    "singularName": "danh-muc-su-kien",
+    "pluralName": "danh-muc-su-kiens",
+    "displayName": "Event"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "datetime": {
+      "type": "datetime"
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "inversedBy": "danh_muc_su_kiens"
+    },
+    "registrations": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::registration.registration",
+      "mappedBy": "danh_muc_su_kien"
+    }
+  }
+}

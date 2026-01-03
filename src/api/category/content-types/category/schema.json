@@ -26,6 +26,12 @@
     },
     "description": {
       "type": "text"
+    },
+    "danh_muc_su_kiens": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::danh-muc-su-kien.danh-muc-su-kien",
+      "mappedBy": "category"
     }
   }
 }

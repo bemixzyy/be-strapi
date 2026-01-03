@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "registrations",
+  "info": {
+    "singularName": "registration",
+    "pluralName": "registrations",
+    "displayName": "Registration"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fullName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "danh_muc_su_kien": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::danh-muc-su-kien.danh-muc-su-kien",
+      "inversedBy": "registrations"
+    }
+  }
+}
